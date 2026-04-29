@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f7f3ea" />
+    <title>Danmarks Tekniske Museum</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="phone-shell" aria-label="Danmarks Tekniske Museum mobile app">
+      <section class="app" id="app">
+        <div class="status-line">
+          <button class="brand-lockup action" data-action="home" aria-label="Go home">
+            <svg class="logo-mark" viewBox="0 0 242 250" aria-hidden="true" focusable="false">
+              <rect x="136" y="0" width="16" height="7"></rect>
+              <rect x="109" y="7" width="15" height="7"></rect>
+              <rect x="136" y="7" width="16" height="7"></rect>
+              <rect x="81" y="14" width="15" height="61"></rect>
+              <rect x="109" y="14" width="15" height="61"></rect>
+              <rect x="136" y="14" width="16" height="61"></rect>
+              <rect x="0" y="75" width="180" height="43"></rect>
+              <rect x="0" y="118" width="43" height="23"></rect>
+              <rect x="137" y="118" width="43" height="23"></rect>
+              <rect x="0" y="141" width="43" height="43"></rect>
+              <rect x="137" y="141" width="105" height="43"></rect>
+              <rect x="0" y="184" width="43" height="23"></rect>
+              <rect x="200" y="184" width="42" height="23"></rect>
+              <rect x="0" y="207" width="138" height="42"></rect>
+              <rect x="200" y="207" width="42" height="42"></rect>
+              <rect x="0" y="249" width="138" height="1"></rect>
+            </svg>
+          </button>
+          <div class="status-actions">
+            <button class="back-button action" id="backButton" data-action="back" aria-label="Go back">Back</button>
+            <button class="plan-pill action" data-route="events" aria-label="View saved plan">
+              <span id="planCount">0</span>
+              <span>Saved</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="route-frame">
+          <div class="crt-scan" aria-hidden="true"></div>
+          <section id="screen" class="screen" tabindex="-1"></section>
+        </div>
+
+        <nav class="tabbar" aria-label="Primary navigation">
+          <button class="tab action" data-route="home" aria-label="Home">
+            <span class="tab-icon tab-home" aria-hidden="true"></span><span>Home</span>
+          </button>
+          <button class="tab action" data-route="events" aria-label="Events">
+            <span class="tab-icon tab-events" aria-hidden="true"></span><span>Events</span>
+          </button>
+          <button class="tab action" data-route="history" aria-label="History">
+            <span class="tab-icon tab-history" aria-hidden="true"></span><span>History</span>
+          </button>
+          <button class="tab action" data-route="search" aria-label="Search">
+            <span class="tab-icon tab-search" aria-hidden="true"></span><span>Search</span>
+          </button>
+          <button class="tab action" data-route="settings" aria-label="Settings">
+            <span class="tab-icon tab-settings" aria-hidden="true"></span><span>Settings</span>
+          </button>
+        </nav>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
